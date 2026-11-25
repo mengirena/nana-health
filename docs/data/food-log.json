@@ -13,17 +13,67 @@
  },
  "days": [
   {
+   "date": "2026-11-24",
+   "weekday": "Tue",
+   "dayType": "Bootcamp + Prime A",
+   "calories": 1441,
+   "proteinG": 101,
+   "calciumMg": 775,
+   "fiberG": 26.2,
+   "waterL": 1.53,
+   "fatG": 71.8,
+   "saturatedFatG": 13.2,
+   "cholesterolMg": 345,
+   "items": [
+    {
+     "name": "Pre-workout protein shake (5:20 AM, Truvani version)",
+     "kcal": 189,
+     "proteinG": 23,
+     "time": "5:20 AM",
+     "photo": "2026-11-16-shake"
+    },
+    {
+     "name": "Breakfast: avocado toast (1 slice white toast + 1 medium avocado)",
+     "kcal": 315,
+     "proteinG": 6,
+     "photo": "2026-11-24-breakfast"
+    },
+    {
+     "name": "Broccoli egg bake v2, small cube (~1/6 of whole bake)",
+     "kcal": 87,
+     "proteinG": 9
+    },
+    {
+     "name": "Lunch: Hungryroot Salmon + Mixed Veggie Skillet, 2nd serving (recipe label)",
+     "kcal": 470,
+     "proteinG": 31,
+     "photo": "2026-11-22-dinner"
+    },
+    {
+     "name": "Dinner: Hungryroot Lemony Lobster Tails + Broccoli Couscous, 2nd serving (recipe label)",
+     "kcal": 360,
+     "proteinG": 32,
+     "photo": "2026-11-22-lunch"
+    },
+    {
+     "name": "Supplements",
+     "kcal": 20
+    }
+   ],
+   "notes": "FINAL. Shake + avocado toast + broccoli bake v2 cube (~1/6) + 1 full Iron Flask. Lunch: salmon skillet serving 2 (label 470). Dinner: lobster couscous serving 2 (label 360). Supplements taken."
+  },
+  {
    "date": "2026-11-23",
    "dayType": "Boxing bootcamp day 6",
-   "calories": 1039,
-   "proteinG": 69,
-   "calciumMg": 521,
-   "fiberG": 14.4,
-   "waterL": 0.65,
-   "fatG": 51.8,
-   "saturatedFatG": 14.8,
-   "cholesterolMg": 115,
-   "notes": "Shake (Truvani) + latte logged. Supplements not yet reported.",
+   "calories": 2016,
+   "proteinG": 137,
+   "calciumMg": 1100,
+   "fiberG": 23.4,
+   "waterL": 3.01,
+   "fatG": 83.1,
+   "saturatedFatG": 22.1,
+   "cholesterolMg": 697,
+   "notes": "FINAL. Shake + latte + breakfast (pancakes, 2 fried eggs, broccoli) + supplements incl. beta-alanine + Chi Forest goji (label 10; mixed into a flask) + lunch pasta (label 500) + dinner halibut bowl serving 2. Water 3.01 L (2 flasks incl. beverage + shake + latte).",
    "items": [
     {
      "name": "Pre-workout protein shake (5:20 AM, Truvani version)",
@@ -42,6 +92,27 @@
      "kcal": 700,
      "proteinG": 38,
      "photo": "2026-11-21-lunch"
+    },
+    {
+     "name": "Breakfast: Crepini protein pancakes (4, whole package) + fried eggs x2 + broccoli",
+     "kcal": 447,
+     "proteinG": 34,
+     "photo": "2026-11-23-breakfast"
+    },
+    {
+     "name": "Supplements (incl. beta-alanine x2 today)",
+     "kcal": 20
+    },
+    {
+     "name": "Chi Forest Red Date & Goji drink, 500 mL (label)",
+     "kcal": 10,
+     "proteinG": 0
+    },
+    {
+     "name": "Lunch: Hungryroot Chicken + Mushroom Spinach Artichoke Pasta (red lentil fusilli), 1 serving (recipe label)",
+     "kcal": 500,
+     "proteinG": 34,
+     "photo": "2026-11-23-lunch"
     }
    ]
   },
