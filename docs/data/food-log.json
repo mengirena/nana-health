@@ -13,6 +13,72 @@
  },
  "days": [
   {
+   "date": "2026-11-26",
+   "weekday": "Thu",
+   "dayType": "Thanksgiving — bootcamp + Prime B",
+   "calories": 2288,
+   "proteinG": 168,
+   "calciumMg": 1117,
+   "fiberG": 15.9,
+   "waterL": 2.68,
+   "fatG": 82.2,
+   "saturatedFatG": 27.5,
+   "cholesterolMg": 622,
+   "items": [
+    {
+     "name": "Pre-workout protein shake (Truvani version)",
+     "kcal": 189,
+     "proteinG": 23,
+     "time": "5:20 AM",
+     "photo": "2026-11-16-shake"
+    },
+    {
+     "name": "Breakfast: broccoli egg bake v2, 4 pieces (~1/3) + pineapple spears x2",
+     "kcal": 274,
+     "proteinG": 20,
+     "photo": "2026-11-25-breakfast"
+    },
+    {
+     "name": "Chai tea, large mug",
+     "kcal": 150,
+     "proteinG": 4
+    },
+    {
+     "name": "Latte",
+     "kcal": 150,
+     "proteinG": 8
+    },
+    {
+     "name": "Supplements",
+     "kcal": 20
+    },
+    {
+     "name": "Lunch: Hungryroot Gingery Poke Salmon + Cucumber Bowl, 1 serving (recipe label)",
+     "kcal": 370,
+     "proteinG": 16
+    },
+    {
+     "name": "Afternoon: red date yogurt cake, small piece (~1/4 of Katie recipe cake)",
+     "kcal": 75,
+     "proteinG": 10,
+     "photo": "2026-11-26-cake"
+    },
+    {
+     "name": "Dinner: tandoori chicken wings x2 + chutneys",
+     "kcal": 290,
+     "proteinG": 26,
+     "photo": "2026-11-26-dinner"
+    },
+    {
+     "name": "Dinner: beef noodle soup, big bowl (beef shank ~200 g + noodles + bok choy)",
+     "kcal": 770,
+     "proteinG": 61,
+     "photo": "2026-11-26-noodles"
+    }
+   ],
+   "notes": "FINAL. Thanksgiving. Shake + breakfast (bake + pineapple) + chai + latte + supplements. Lunch: poke salmon bowl (label 370). Red date cake piece. Dinner: tandoori wings x2 + big beef noodle soup. Water 2.68 L (flask 1.18 confirmed Nov 27 + shake/chai/latte/broth)."
+  },
+  {
    "date": "2026-11-25",
    "weekday": "Wed",
    "dayType": "Bootcamp",
