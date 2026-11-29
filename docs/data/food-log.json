@@ -13,6 +13,130 @@
  },
  "days": [
   {
+   "date": "2026-11-28",
+   "weekday": "Sat",
+   "dayType": "Fellowship of Craft day",
+   "calories": 2371,
+   "proteinG": 119,
+   "calciumMg": 774,
+   "fiberG": 17.0,
+   "waterL": 1.1,
+   "fatG": 89.0,
+   "saturatedFatG": 33.2,
+   "cholesterolMg": 799,
+   "items": [
+    {
+     "name": "Breakfast: egg roll in Vietnamese rice paper (2 eggs + basil) + half orange",
+     "kcal": 257,
+     "proteinG": 13,
+     "photo": "2026-11-28-breakfast"
+    },
+    {
+     "name": "Oat milk chai, large mug",
+     "kcal": 200,
+     "proteinG": 2
+    },
+    {
+     "name": "Fair snack: popcorn, 4/5 of a festival box",
+     "kcal": 200,
+     "proteinG": 3
+    },
+    {
+     "name": "Hot dog, one bite",
+     "kcal": 50,
+     "proteinG": 2
+    },
+    {
+     "name": "Hojicha latte, iced (small shop)",
+     "kcal": 170,
+     "proteinG": 6
+    },
+    {
+     "name": "Market lunch: Japanese curry udon with fried egg + karaage x3",
+     "kcal": 830,
+     "proteinG": 32,
+     "photo": "2026-11-28-lunch"
+    },
+    {
+     "name": "Coconut cashew ice cream, small cup",
+     "kcal": 210,
+     "proteinG": 2,
+     "photo": "2026-11-28-icecream"
+    },
+    {
+     "name": "Dinner: leftover blackened chicken + sweet potato, 2 portions (hers + Nishanth’s)",
+     "kcal": 454,
+     "proteinG": 62
+    }
+   ],
+   "notes": "FINAL (backfilled Nov 29). Fellowship of Craft day in Oakland. No shake (Saturday), supplements not reported."
+  },
+  {
+   "date": "2026-11-27",
+   "weekday": "Fri",
+   "dayType": "Bootcamp",
+   "calories": 2137,
+   "proteinG": 120,
+   "calciumMg": 1041,
+   "fiberG": 16.5,
+   "waterL": 2.49,
+   "fatG": 63.2,
+   "saturatedFatG": 18.8,
+   "cholesterolMg": 608,
+   "items": [
+    {
+     "name": "Pre-workout protein shake (Truvani version)",
+     "kcal": 189,
+     "proteinG": 23,
+     "time": "5:20 AM",
+     "photo": "2026-11-16-shake"
+    },
+    {
+     "name": "Breakfast: toast x2 + eggs x2 + cucumber (open-face)",
+     "kcal": 345,
+     "proteinG": 12,
+     "photo": "2026-11-27-breakfast"
+    },
+    {
+     "name": "Chai oat latte, large mug",
+     "kcal": 200,
+     "proteinG": 2
+    },
+    {
+     "name": "Lunch: blackened chicken breast + sweet potato + broccoli (served 610, leftover ~227 subtracted after photo)",
+     "kcal": 383,
+     "proteinG": 50,
+     "photo": "2026-11-27-lunch"
+    },
+    {
+     "name": "Crema osmanthus oolong, shared with Nishanth (her half)",
+     "kcal": 190,
+     "proteinG": 1
+    },
+    {
+     "name": "Dinner: paella, one full bowl (rice, chicken, calamari, mussels, sausage)",
+     "kcal": 660,
+     "proteinG": 32,
+     "photo": "2026-11-27-dinner"
+    },
+    {
+     "name": "gimme seaweed snack pack (label), before dinner",
+     "kcal": 30,
+     "proteinG": 1
+    },
+    {
+     "name": "Dinner drink: Fresh Victor Cactus Pear & Pomegranate mixer, 1 coupe glass (~5.5 fl oz, label)",
+     "kcal": 120,
+     "proteinG": 0
+    },
+    {
+     "name": "Supplements",
+     "kcal": 20
+    }
+   ],
+   "notes": "FINAL. Shake + toast/eggs/cucumber + chai oat latte. Lunch chicken plate with leftover subtracted (~383 eaten). Crema oolong shared (half). Dinner paella bowl + Fresh Victor mixer glass (~120, label). Supplements taken. Water 2.49 L incl. 1 full Iron Flask. Late add Nov 27 evening: gimme seaweed pack before dinner (+30)."
+  },
+  {
    "date": "2026-11-26",
    "weekday": "Thu",
    "dayType": "Thanksgiving — bootcamp + Prime B",
