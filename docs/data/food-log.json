@@ -13,16 +13,73 @@
  },
  "days": [
   {
+   "date": "2026-11-29",
+   "weekday": "Sun",
+   "dayType": "Prime C (moved from Sat)",
+   "calories": 1594,
+   "proteinG": 108,
+   "calciumMg": 372,
+   "fiberG": 14.6,
+   "waterL": 1.39,
+   "fatG": 42.2,
+   "saturatedFatG": 10.8,
+   "cholesterolMg": 168,
+   "items": [
+    {
+     "name": "Protein shake (Truvani version)",
+     "kcal": 189,
+     "proteinG": 23,
+     "photo": "2026-11-16-shake"
+    },
+    {
+     "name": "Lunch: leftover beef noodle soup (beef ~150 g + noodles ~180 g + greens, broth diluted)",
+     "kcal": 610,
+     "proteinG": 47,
+     "photo": "2026-11-29-lunch"
+    },
+    {
+     "name": "gimme seaweed pack (label)",
+     "kcal": 30,
+     "proteinG": 1
+    },
+    {
+     "name": "Red date yogurt cake, 3 bites",
+     "kcal": 35,
+     "proteinG": 5
+    },
+    {
+     "name": "Small candies x2",
+     "kcal": 40,
+     "proteinG": 0
+    },
+    {
+     "name": "Dinner: Hungryroot Sesame Ginger Scallops + Broccoli Stir-Fry, 1 serving (recipe label)",
+     "kcal": 640,
+     "proteinG": 32
+    },
+    {
+     "name": "Pineapple spear x1",
+     "kcal": 50,
+     "proteinG": 0
+    },
+    {
+     "name": "Creatine only (Centrum/fish oil/cranberry skipped)",
+     "kcal": 0
+    }
+   ],
+   "notes": "FINAL. Prime C moved from Sat. Shake + beef noodle leftover lunch + seaweed + cake bites + candies. Dinner: scallop stir-fry (label 640). Pineapple spear. Water 1.39 L. Creatine only - other supplements skipped."
+  },
+  {
    "date": "2026-11-28",
    "weekday": "Sat",
    "dayType": "Fellowship of Craft day",
-   "calories": 2371,
+   "calories": 2251,
    "proteinG": 119,
    "calciumMg": 774,
    "fiberG": 17.0,
-   "waterL": 1.1,
-   "fatG": 89.0,
-   "saturatedFatG": 33.2,
+   "waterL": 0.9,
+   "fatG": 83.0,
+   "saturatedFatG": 30.7,
    "cholesterolMg": 799,
    "items": [
     {
@@ -52,8 +109,8 @@
      "proteinG": 6
     },
     {
-     "name": "Market lunch: Japanese curry udon with fried egg + karaage x3",
-     "kcal": 830,
+     "name": "Market lunch: Japanese curry udon (noodles, veg, egg eaten; most broth left) + karaage x3",
+     "kcal": 710,
      "proteinG": 32,
      "photo": "2026-11-28-lunch"
     },
@@ -69,7 +126,7 @@
      "proteinG": 62
     }
    ],
-   "notes": "FINAL (backfilled Nov 29). Fellowship of Craft day in Oakland. No shake (Saturday), supplements not reported."
+   "notes": "FINAL (backfilled Nov 29). Fellowship of Craft day in Oakland. No shake (Saturday), supplements not reported. Correction Nov 29: curry broth mostly left uneaten (-120 kcal)."
   },
   {
    "date": "2026-11-27",
