@@ -13,12 +13,39 @@
  },
  "days": [
   {
+   "date": "2026-12-07",
+   "weekday": "Mon",
+   "dayType": "Bootcamp",
+   "calories": 710,
+   "proteinG": 53,
+   "calciumMg": 435,
+   "fiberG": 13.0,
+   "waterL": 0.6,
+   "fatG": 26.0,
+   "saturatedFatG": 8.5,
+   "cholesterolMg": 375,
+   "items": [
+    {
+     "name": "Pre-workout protein shake, NO chia today (forgot) - ESTIMATE ~150 kcal",
+     "kcal": 150,
+     "proteinG": 29,
+     "photo": "2026-11-16-shake"
+    },
+    {
+     "name": "Office breakfast (ALL ESTIMATES, no labels): scrambled eggs+whites ~200 + tater tots x3 ~60 + spinach ~30 + chia pudding ~140 + pineapple x6 ~60 + coffee w/ milk ~70",
+     "kcal": 560,
+     "proteinG": 24
+    }
+   ],
+   "notes": "So far: no-chia shake + office breakfast (all estimates). Supplements, lunch, dinner TBC."
+  },
+  {
    "date": "2026-12-06",
    "weekday": "Sun",
    "dayType": "Full-body training",
-   "calories": 1639,
-   "proteinG": 90,
-   "calciumMg": 914,
+   "calories": 1779,
+   "proteinG": 95,
+   "calciumMg": 1064,
    "fiberG": 7.0,
    "waterL": 2.03,
    "fatG": 92.5,
@@ -53,6 +80,11 @@
     {
      "name": "Supplements (Alive! multi + fish oil x2 + cranberry + beta-alanine x2)",
      "kcal": 20
+    },
+    {
+     "name": "Hot chocolate ~150 mL, homemade by Nishanth (evening; ESTIMATE, milk-based assumed; moved from Dec 7 per Irena)",
+     "kcal": 140,
+     "proteinG": 5
     }
    ],
    "notes": "FINAL. Full-body training. Oat latte (est), Pickle Beef Hot Dog 1 serving (label; servings unconfirmed), chocolate milk full carton (label; amount unconfirmed), whey shake (est), Creamy Miso Salmon 1 serving (label; servings unconfirmed), supplements taken, 1 full Iron Flask."
