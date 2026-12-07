@@ -13,6 +13,106 @@
  },
  "days": [
   {
+   "date": "2026-12-06",
+   "weekday": "Sun",
+   "dayType": "Full-body training",
+   "calories": 1639,
+   "proteinG": 90,
+   "calciumMg": 914,
+   "fiberG": 7.0,
+   "waterL": 2.03,
+   "fatG": 92.5,
+   "saturatedFatG": 20.7,
+   "cholesterolMg": 170,
+   "items": [
+    {
+     "name": "Oat latte (estimate)",
+     "kcal": 180,
+     "proteinG": 4
+    },
+    {
+     "name": "Lunch: Hungryroot Pickle Beef Hot Dog w/ Garlic Sauce on Baguette, 1 serving (label; servings unconfirmed)",
+     "kcal": 460,
+     "proteinG": 12
+    },
+    {
+     "name": "Kuang Chuan chocolate milk, 200 mL carton (label 119.2 kcal; full carton assumed, unconfirmed)",
+     "kcal": 119,
+     "proteinG": 3.6
+    },
+    {
+     "name": "Whey protein shake, post-workout (estimate, no brand given)",
+     "kcal": 130,
+     "proteinG": 24
+    },
+    {
+     "name": "Lunch+dinner combined: Hungryroot Creamy Miso Salmon + Asian Skillet Veggies, 1 serving (label; servings unconfirmed)",
+     "kcal": 730,
+     "proteinG": 46
+    },
+    {
+     "name": "Supplements (Alive! multi + fish oil x2 + cranberry + beta-alanine x2)",
+     "kcal": 20
+    }
+   ],
+   "notes": "FINAL. Full-body training. Oat latte (est), Pickle Beef Hot Dog 1 serving (label; servings unconfirmed), chocolate milk full carton (label; amount unconfirmed), whey shake (est), Creamy Miso Salmon 1 serving (label; servings unconfirmed), supplements taken, 1 full Iron Flask."
+  },
+  {
+   "date": "2026-12-05",
+   "weekday": "Sat",
+   "dayType": "Prime C",
+   "calories": 1900,
+   "proteinG": 119,
+   "calciumMg": 1260,
+   "fiberG": 17.0,
+   "waterL": 1.27,
+   "fatG": 78.0,
+   "saturatedFatG": 23.0,
+   "cholesterolMg": 320,
+   "items": [
+    {
+     "name": "Breakfast: Southwest tofu salad MODIFIED - Rainbow Veggie Mix swap + Hungryroot house dressing + bison patty added (built from components)",
+     "kcal": 570,
+     "proteinG": 47
+    },
+    {
+     "name": "Chi Forest Mung Bean Drink, 1 bottle 500 mL (label 10 kcal; full bottle assumed, unconfirmed)",
+     "kcal": 10
+    },
+    {
+     "name": "Latte",
+     "kcal": 150,
+     "proteinG": 8
+    },
+    {
+     "name": "Lunch: Hungryroot Smoky BBQ Sheet Pan Trout & Cauliflower, 1 serving (label)",
+     "kcal": 410,
+     "proteinG": 32,
+     "photo": "2026-12-01-lunch"
+    },
+    {
+     "name": "Thai tea, 1 pouch ~16 oz (Chinita Baker, Mercantile; photo showed it in progress - full pouch logged, adjust if unfinished)",
+     "kcal": 280,
+     "photo": "2026-12-05-thai-tea"
+    },
+    {
+     "name": "Ube flan, 4 bites",
+     "kcal": 70
+    },
+    {
+     "name": "Dinner: leftover Hungryroot Lemony Lobster Tails + Broccoli Couscous, 1 serving (label)",
+     "kcal": 360,
+     "proteinG": 32,
+     "photo": "2026-11-22-lunch"
+    },
+    {
+     "name": "Jaggery chai, a few sips",
+     "kcal": 50
+    }
+   ],
+   "notes": "FINAL (closed Dec 6 with flags). Prime C day. Modified tofu salad breakfast (components est), Chi Forest Mung Bean (full bottle assumed), latte, trout & cauliflower lunch (label), Thai tea full pouch (assumed finished - unconfirmed), ube flan 4 bites, lobster couscous dinner (label), jaggery chai sips. Supplements NOT reported."
+  },
+  {
    "date": "2026-12-04",
    "weekday": "Fri",
    "dayType": "Bootcamp",
@@ -62,9 +162,9 @@
    "date": "2026-12-03",
    "weekday": "Thu",
    "dayType": "Prime B + bootcamp",
-   "calories": 1694,
-   "proteinG": 129,
-   "calciumMg": 1342,
+   "calories": 1643,
+   "proteinG": 127,
+   "calciumMg": 1246,
    "fiberG": 18.3,
    "waterL": 2.23,
    "fatG": 50.0,
@@ -89,8 +189,8 @@
      "photo": "2026-12-03-breakfast"
     },
     {
-     "name": "Kuang Chuan I Love Milk chocolate milk, 200 mL carton (estimate, panel not shown)",
-     "kcal": 170,
+     "name": "Kuang Chuan I Love Milk chocolate milk, 200 mL carton (LABEL per carton: 119.2 kcal, P3.6, Ca 104 - corrected Dec 6, was a 170 estimate)",
+     "kcal": 119,
      "proteinG": 6
     },
     {
