@@ -61,13 +61,13 @@
    "date": "2026-12-05",
    "weekday": "Sat",
    "dayType": "Prime C",
-   "calories": 1900,
+   "calories": 1760,
    "proteinG": 119,
    "calciumMg": 1260,
    "fiberG": 17.0,
-   "waterL": 1.27,
+   "waterL": 1.03,
    "fatG": 78.0,
-   "saturatedFatG": 23.0,
+   "saturatedFatG": 22.0,
    "cholesterolMg": 320,
    "items": [
     {
@@ -91,8 +91,8 @@
      "photo": "2026-12-01-lunch"
     },
     {
-     "name": "Thai tea, 1 pouch ~16 oz (Chinita Baker, Mercantile; photo showed it in progress - full pouch logged, adjust if unfinished)",
-     "kcal": 280,
+     "name": "Thai tea, HALF pouch ~8 oz (Chinita Baker, Mercantile; corrected by Irena Dec 6)",
+     "kcal": 140,
      "photo": "2026-12-05-thai-tea"
     },
     {
@@ -110,7 +110,7 @@
      "kcal": 50
     }
    ],
-   "notes": "FINAL (closed Dec 6 with flags). Prime C day. Modified tofu salad breakfast (components est), Chi Forest Mung Bean (full bottle assumed), latte, trout & cauliflower lunch (label), Thai tea full pouch (assumed finished - unconfirmed), ube flan 4 bites, lobster couscous dinner (label), jaggery chai sips. Supplements NOT reported."
+   "notes": "FINAL. Prime C day. Modified tofu salad breakfast (components est), Chi Forest Mung Bean (full bottle assumed), latte, trout & cauliflower lunch (label), Thai tea HALF pouch (confirmed Dec 6), ube flan 4 bites, lobster couscous dinner (label), jaggery chai sips. Supplements NOT reported."
   },
   {
    "date": "2026-12-04",
