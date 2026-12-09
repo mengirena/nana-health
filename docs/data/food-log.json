@@ -13,17 +13,47 @@
  },
  "days": [
   {
+   "date": "2026-12-08",
+   "weekday": "Tue",
+   "dayType": "Prime A + bootcamp",
+   "calories": 315,
+   "proteinG": 33,
+   "calciumMg": 15,
+   "fiberG": 1.0,
+   "waterL": 0.0,
+   "fatG": 9.0,
+   "saturatedFatG": 0.5,
+   "cholesterolMg": 90,
+   "items": [
+    {
+     "name": "Breakfast: True Story Organic Oven Roasted Chicken Breast, 4 slices pan-warmed (~4 oz = 2 servings, label; AMOUNT UNCONFIRMED - whole pack would be 240 kcal/P45)",
+     "kcal": 160,
+     "proteinG": 30
+    },
+    {
+     "name": "Open sandwich: toast 1 slice + cucumber x7 (ESTIMATE)",
+     "kcal": 100,
+     "proteinG": 3
+    },
+    {
+     "name": "Hungryroot Creamy Miso Dressing ~1 Tbsp (LABEL: 110 kcal/2 Tbsp; amount unconfirmed)",
+     "kcal": 55
+    }
+   ],
+   "notes": "So far: chicken breast breakfast. Shake not reported yet. Supplements, lunch, dinner TBC."
+  },
+  {
    "date": "2026-12-07",
    "weekday": "Mon",
    "dayType": "Bootcamp",
-   "calories": 850,
-   "proteinG": 57,
-   "calciumMg": 585,
-   "fiberG": 13.0,
-   "waterL": 0.75,
-   "fatG": 30.0,
-   "saturatedFatG": 10.0,
-   "cholesterolMg": 380,
+   "calories": 1825,
+   "proteinG": 118,
+   "calciumMg": 940,
+   "fiberG": 17.5,
+   "waterL": 2.08,
+   "fatG": 81.0,
+   "saturatedFatG": 18.0,
+   "cholesterolMg": 911,
    "items": [
     {
      "name": "Pre-workout protein shake, NO chia today (forgot) - ESTIMATE ~150 kcal",
@@ -37,12 +67,24 @@
      "proteinG": 24
     },
     {
-     "name": "Office hot chocolate 150 mL (confirmed amount; ESTIMATE values, milk-based assumed)",
-     "kcal": 140,
-     "proteinG": 4
+     "name": "Office hot chocolate 50 mL only (corrected by Irena; ESTIMATE values, milk-based assumed)",
+     "kcal": 47,
+     "proteinG": 1
+    },
+    {
+     "name": "Office lunch (per-item ESTIMATES): braised tofu 2 slabs ~200 + popcorn chicken ~130 g ~340 + shrimp fried rice ~3/4 cup ~200 + green beans ~35 + bok choy ~15",
+     "kcal": 790,
+     "proteinG": 43,
+     "photo": "2026-12-07-lunch"
+    },
+    {
+     "name": "Dinner: egg tofu 1 strip + 3 eggs + 100 mL egg white, pan-fried, soy sauce + Lao Gan Ma - HALF eaten (per Irena)",
+     "kcal": 278,
+     "proteinG": 22,
+     "photo": "2026-12-07-dinner"
     }
    ],
-   "notes": "So far: no-chia shake + office breakfast (all estimates). Supplements, lunch, dinner TBC."
+   "notes": "FINAL. Bootcamp. No-chia shake (est). Office breakfast + lunch (all estimates). Office hot chocolate 50 mL only. Dinner egg tofu + eggs, half eaten. Supplements NOT taken (forgot - confirmed Dec 8). Water: morning drinks + 1/2 Iron Flask + 2 cups + Hint water (1 can assumed)."
   },
   {
    "date": "2026-12-06",
