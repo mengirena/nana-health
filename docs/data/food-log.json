@@ -16,13 +16,13 @@
    "date": "2026-12-10",
    "weekday": "Thu",
    "dayType": "Travel day (SFO-Brisbane flight tonight)",
-   "calories": 485,
+   "calories": 505,
    "proteinG": 33,
-   "calciumMg": 230,
+   "calciumMg": 360,
    "fiberG": 4.0,
    "waterL": 0.75,
-   "fatG": 31.0,
-   "saturatedFatG": 11.0,
+   "fatG": 33.0,
+   "saturatedFatG": 11.3,
    "cholesterolMg": 593,
    "items": [
     {
@@ -35,9 +35,13 @@
      "kcal": 475,
      "proteinG": 33,
      "photo": "2026-12-10-breakfast"
+    },
+    {
+     "name": "Supplements (full set per photo: Alive! + fish oil x2 + cranberry + beta-alanine x2)",
+     "kcal": 20
     }
    ],
-   "notes": "So far: Chi Forest drink + breakfast (photo, via main chat). Flight to Brisbane tonight."
+   "notes": "So far: Chi Forest drink + breakfast + supplements (full set, photo). Flight to Brisbane tonight."
   },
   {
    "date": "2026-12-09",
