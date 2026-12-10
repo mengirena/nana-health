@@ -13,22 +13,43 @@
  },
  "days": [
   {
+   "date": "2026-12-09",
+   "weekday": "Wed",
+   "dayType": "Bootcamp",
+   "calories": 45,
+   "proteinG": 0,
+   "calciumMg": 0,
+   "fiberG": 3.0,
+   "waterL": 0.36,
+   "fatG": 0.0,
+   "saturatedFatG": 0.0,
+   "cholesterolMg": 0,
+   "items": [
+    {
+     "name": "Better Booch Strawberry Lemonade Kombucha, 1 can 355 mL (LABEL: 45 kcal, fiber 3 g, sugars 7 g)",
+     "kcal": 45,
+     "photo": "2026-12-09-kombucha"
+    }
+   ],
+   "notes": "So far: kombucha only. Rest of day TBC."
+  },
+  {
    "date": "2026-12-08",
    "weekday": "Tue",
    "dayType": "Prime A + bootcamp",
-   "calories": 315,
-   "proteinG": 33,
-   "calciumMg": 15,
-   "fiberG": 1.0,
-   "waterL": 0.0,
-   "fatG": 9.0,
-   "saturatedFatG": 0.5,
-   "cholesterolMg": 90,
+   "calories": 1709,
+   "proteinG": 155,
+   "calciumMg": 1034,
+   "fiberG": 17.9,
+   "waterL": 0.94,
+   "fatG": 58.5,
+   "saturatedFatG": 13.7,
+   "cholesterolMg": 617,
    "items": [
     {
-     "name": "Breakfast: True Story Organic Oven Roasted Chicken Breast, 4 slices pan-warmed (~4 oz = 2 servings, label; AMOUNT UNCONFIRMED - whole pack would be 240 kcal/P45)",
-     "kcal": 160,
-     "proteinG": 30
+     "name": "Breakfast: True Story Organic Oven Roasted Chicken Breast, a few pieces ~palm-size total (~3.5 oz, label-based; amount per Irena)",
+     "kcal": 140,
+     "proteinG": 26
     },
     {
      "name": "Open sandwich: toast 1 slice + cucumber x7 (ESTIMATE)",
@@ -38,9 +59,45 @@
     {
      "name": "Hungryroot Creamy Miso Dressing ~1 Tbsp (LABEL: 110 kcal/2 Tbsp; amount unconfirmed)",
      "kcal": 55
+    },
+    {
+     "name": "Pre-workout protein shake (BASELINE: GOL 2 scoops + Thorne creatine + chia, water base, no sesame)",
+     "kcal": 204,
+     "proteinG": 31,
+     "photo": "2026-11-16-shake"
+    },
+    {
+     "name": "Lunch: Hungryroot Lemony Lobster Tails + Broccoli Couscous, 1 serving (label)",
+     "kcal": 360,
+     "proteinG": 32,
+     "photo": "2026-11-22-lunch"
+    },
+    {
+     "name": "Latte, 12 oz",
+     "kcal": 150,
+     "proteinG": 8
+    },
+    {
+     "name": "Latte, 8 oz",
+     "kcal": 100,
+     "proteinG": 5
+    },
+    {
+     "name": "Dinner: Hungryroot Creamy Miso Chicken Thighs w/ Sweet Potato + Zucchini, 1 serving (label; servings unconfirmed)",
+     "kcal": 460,
+     "proteinG": 43
+    },
+    {
+     "name": "Supplements (Alive! multi + fish oil x2 + cranberry + beta-alanine x2)",
+     "kcal": 20
+    },
+    {
+     "name": "Egg tofu, evening - portion = what she ate of it yesterday (~1/2 strip, ~120 g; interpretation flagged)",
+     "kcal": 120,
+     "proteinG": 7
     }
    ],
-   "notes": "So far: chicken breast breakfast. Shake not reported yet. Supplements, lunch, dinner TBC."
+   "notes": "FINAL. Prime A + bootcamp. Baseline shake. Chicken breast breakfast (palm-size ~3.5 oz, label). Lobster lunch (label). Lattes x2 (12 oz + 8 oz). Creamy Miso Chicken Thighs dinner 1 serving (label; servings unconfirmed). Egg tofu evening (~1/2 strip, interpretation flagged). Supplements taken. Water 0.94 L as reported (no flask reported)."
   },
   {
    "date": "2026-12-07",
