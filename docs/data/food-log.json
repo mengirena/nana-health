@@ -16,13 +16,13 @@
    "date": "2026-12-10",
    "weekday": "Thu",
    "dayType": "Travel day (SFO-Brisbane flight tonight)",
-   "calories": 465,
+   "calories": 485,
    "proteinG": 33,
    "calciumMg": 230,
    "fiberG": 4.0,
    "waterL": 0.75,
-   "fatG": 29.5,
-   "saturatedFatG": 10.0,
+   "fatG": 31.0,
+   "saturatedFatG": 11.0,
    "cholesterolMg": 593,
    "items": [
     {
@@ -31,8 +31,8 @@
      "photo": "2026-12-10-chi-forest"
     },
     {
-     "name": "Breakfast: broccoli ~150 g + scrambled eggs (~3) with sausage/ham chunks ~50 g + coffee with milk ~250 mL (ESTIMATES from photo)",
-     "kcal": 455,
+     "name": "Breakfast: broccoli ~150 g + scrambled eggs (~3) with beef sausage ~50 g (leftover from beef sausage baguette; corrected Dec 10) + coffee with milk ~250 mL (ESTIMATES from photo)",
+     "kcal": 475,
      "proteinG": 33,
      "photo": "2026-12-10-breakfast"
     }
