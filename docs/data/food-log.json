@@ -16,14 +16,14 @@
    "date": "2026-12-09",
    "weekday": "Wed",
    "dayType": "Bootcamp",
-   "calories": 1688,
-   "proteinG": 140,
-   "calciumMg": 1238,
-   "fiberG": 12.4,
+   "calories": 2328,
+   "proteinG": 154,
+   "calciumMg": 1184,
+   "fiberG": 18.4,
    "waterL": 1.39,
-   "fatG": 76.5,
-   "saturatedFatG": 22.3,
-   "cholesterolMg": 615,
+   "fatG": 138.5,
+   "saturatedFatG": 33.3,
+   "cholesterolMg": 635,
    "items": [
     {
      "name": "Better Booch Strawberry Lemonade Kombucha, 1 can 355 mL (LABEL: 45 kcal, fiber 3 g, sugars 7 g)",
@@ -62,17 +62,17 @@
      "proteinG": 8
     },
     {
-     "name": "Lunch: salmon + bok choy (ESTIMATE, no label)",
-     "kcal": 410,
-     "proteinG": 39
+     "name": "Lunch: Hungryroot Creamy Miso Salmon + Asian Skillet Veggies, 1 serving (LABEL - corrected Dec 9 evening)",
+     "kcal": 730,
+     "proteinG": 46
     },
     {
-     "name": "Dinner: salmon + bok choy, same as lunch (ESTIMATE)",
-     "kcal": 410,
-     "proteinG": 39
+     "name": "Dinner: Hungryroot Creamy Miso Salmon + Asian Skillet Veggies, same as lunch, 1 serving (LABEL - corrected Dec 9 evening)",
+     "kcal": 730,
+     "proteinG": 46
     }
    ],
-   "notes": "FINAL. Bootcamp. Baseline shake. Rice paper egg roll + chocolate milk (label) + supplements (photo; beta-alanine not visible). Flat white + latte. Salmon + bok choy for lunch AND dinner (estimates, no label). Kombucha (label). Water 1.39 L as counted (no flask reported)."
+   "notes": "FINAL (corrected Dec 9 evening with the dish label). Bootcamp. Baseline shake. Egg roll + chocolate milk (label) + supplements (photo; beta-alanine not visible). Flat white + latte. Creamy Miso Salmon 1 serving x2 meals (LABEL). Kombucha (label). Water 1.39 L as counted."
   },
   {
    "date": "2026-12-08",
