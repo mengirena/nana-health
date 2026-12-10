@@ -13,6 +13,27 @@
  },
  "days": [
   {
+   "date": "2026-12-10",
+   "weekday": "Thu",
+   "dayType": "Travel day (SFO-Brisbane flight tonight)",
+   "calories": 10,
+   "proteinG": 0,
+   "calciumMg": 0,
+   "fiberG": 0,
+   "waterL": 0.5,
+   "fatG": 0.0,
+   "saturatedFatG": 0.0,
+   "cholesterolMg": 0,
+   "items": [
+    {
+     "name": "Chi Forest Red Date & Goji Berry Drink, 500 mL bottle (LABEL: 10 kcal, sugars 3 g; whole bottle assumed)",
+     "kcal": 10,
+     "photo": "2026-12-10-chi-forest"
+    }
+   ],
+   "notes": "So far: Chi Forest drink (reported via main chat). Flight to Brisbane tonight."
+  },
+  {
    "date": "2026-12-09",
    "weekday": "Wed",
    "dayType": "Bootcamp",
