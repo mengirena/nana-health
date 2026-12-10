@@ -16,22 +16,63 @@
    "date": "2026-12-09",
    "weekday": "Wed",
    "dayType": "Bootcamp",
-   "calories": 45,
-   "proteinG": 0,
-   "calciumMg": 0,
-   "fiberG": 3.0,
-   "waterL": 0.36,
-   "fatG": 0.0,
-   "saturatedFatG": 0.0,
-   "cholesterolMg": 0,
+   "calories": 1688,
+   "proteinG": 140,
+   "calciumMg": 1238,
+   "fiberG": 12.4,
+   "waterL": 1.39,
+   "fatG": 76.5,
+   "saturatedFatG": 22.3,
+   "cholesterolMg": 615,
    "items": [
     {
      "name": "Better Booch Strawberry Lemonade Kombucha, 1 can 355 mL (LABEL: 45 kcal, fiber 3 g, sugars 7 g)",
      "kcal": 45,
      "photo": "2026-12-09-kombucha"
+    },
+    {
+     "name": "Pre-workout protein shake (BASELINE)",
+     "kcal": 204,
+     "proteinG": 31,
+     "photo": "2026-11-16-shake"
+    },
+    {
+     "name": "Breakfast: Vietnamese rice paper egg roll (2 eggs + basil, paprika) - ESTIMATE",
+     "kcal": 210,
+     "proteinG": 13,
+     "photo": "2026-12-09-breakfast"
+    },
+    {
+     "name": "Kuang Chuan chocolate milk, 200 mL carton (label)",
+     "kcal": 119,
+     "proteinG": 3.6
+    },
+    {
+     "name": "Supplements (Alive! + fish oil x2 + cranberry per photo; beta-alanine not visible)",
+     "kcal": 20
+    },
+    {
+     "name": "Flat white",
+     "kcal": 120,
+     "proteinG": 6
+    },
+    {
+     "name": "Latte",
+     "kcal": 150,
+     "proteinG": 8
+    },
+    {
+     "name": "Lunch: salmon + bok choy (ESTIMATE, no label)",
+     "kcal": 410,
+     "proteinG": 39
+    },
+    {
+     "name": "Dinner: salmon + bok choy, same as lunch (ESTIMATE)",
+     "kcal": 410,
+     "proteinG": 39
     }
    ],
-   "notes": "So far: kombucha only. Rest of day TBC."
+   "notes": "FINAL. Bootcamp. Baseline shake. Rice paper egg roll + chocolate milk (label) + supplements (photo; beta-alanine not visible). Flat white + latte. Salmon + bok choy for lunch AND dinner (estimates, no label). Kombucha (label). Water 1.39 L as counted (no flask reported)."
   },
   {
    "date": "2026-12-08",
