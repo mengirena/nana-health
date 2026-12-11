@@ -16,14 +16,14 @@
    "date": "2026-12-10",
    "weekday": "Thu",
    "dayType": "Travel day (SFO-Brisbane flight tonight)",
-   "calories": 505,
-   "proteinG": 33,
-   "calciumMg": 360,
-   "fiberG": 4.0,
-   "waterL": 0.75,
-   "fatG": 33.0,
-   "saturatedFatG": 11.3,
-   "cholesterolMg": 593,
+   "calories": 1770,
+   "proteinG": 139,
+   "calciumMg": 1136,
+   "fiberG": 12.6,
+   "waterL": 1.35,
+   "fatG": 93.0,
+   "saturatedFatG": 27.3,
+   "cholesterolMg": 1033,
    "items": [
     {
      "name": "Chi Forest Red Date & Goji Berry Drink, 500 mL bottle (LABEL: 10 kcal, sugars 3 g; whole bottle assumed)",
@@ -39,9 +39,25 @@
     {
      "name": "Supplements (full set per photo: Alive! + fish oil x2 + cranberry + beta-alanine x2)",
      "kcal": 20
+    },
+    {
+     "name": "Lunch: Hungryroot Shrimp Bowl with Potatoes + Broccoli Florets, 1 serving (LABEL; servings unconfirmed)",
+     "kcal": 560,
+     "proteinG": 27
+    },
+    {
+     "name": "Dinner: chicken breast ~180 g + broccoli ~100 g + leftover egg/sausage bits (ESTIMATES from photo)",
+     "kcal": 405,
+     "proteinG": 63,
+     "photo": "2026-12-10-dinner"
+    },
+    {
+     "name": "Latte x2",
+     "kcal": 300,
+     "proteinG": 16
     }
    ],
-   "notes": "So far: Chi Forest drink + breakfast + supplements (full set, photo). Flight to Brisbane tonight."
+   "notes": "FINAL (pre-flight). Travel day. Chi Forest drink (label). Breakfast eggs + beef sausage (photo). Supplements full set (photo). Shrimp bowl lunch 1 serving (label). Chicken breast dinner (photo estimates). Lattes x2. No shake. Flight SFO-Brisbane tonight."
   },
   {
    "date": "2026-12-09",
