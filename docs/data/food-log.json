@@ -16,14 +16,14 @@
    "date": "2026-12-12",
    "weekday": "Sat",
    "dayType": "Brisbane arrival (missed VA 932, rebooking pending)",
-   "calories": 1040,
-   "proteinG": 44,
-   "calciumMg": 450,
-   "fiberG": 11.0,
-   "waterL": 0.54,
-   "fatG": 54.0,
-   "saturatedFatG": 17.0,
-   "cholesterolMg": 115,
+   "calories": 1720,
+   "proteinG": 70,
+   "calciumMg": 510,
+   "fiberG": 13.0,
+   "waterL": 1.24,
+   "fatG": 70.0,
+   "saturatedFatG": 21.0,
+   "cholesterolMg": 340,
    "items": [
     {
      "name": "Chia pudding cup with granola + blueberries, Brisbane airport (ESTIMATE)",
@@ -53,9 +53,24 @@
      "kcal": 180,
      "proteinG": 10,
      "photo": "2026-12-12-sushi3"
+    },
+    {
+     "name": "Dinner Sunflower Taiwanese: shredded chicken rice, HALF eaten (ESTIMATE)",
+     "kcal": 275,
+     "proteinG": 19,
+     "photo": "2026-12-12-dinner"
+    },
+    {
+     "name": "Dinner: oyster omelet, HALF eaten (ESTIMATE)",
+     "kcal": 225,
+     "proteinG": 7
+    },
+    {
+     "name": "Pink fruit tea ~700 mL (ESTIMATE, sweetness/amount unconfirmed)",
+     "kcal": 180
     }
    ],
-   "notes": "So far: chia cup + coffee (Brisbane), Sushi Hub 3 plates / 6 pieces (Sydney)."
+   "notes": "FINAL. Brisbane chia cup + coffee. Sushi Hub 3 plates (Sydney). Sunflower Taiwanese dinner: chicken rice + oyster omelet, ~50% left of each; pink tea. No shake/supplements reported."
   },
   {
    "date": "2026-12-11",
