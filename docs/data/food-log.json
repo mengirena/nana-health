@@ -13,6 +13,60 @@
  },
  "days": [
   {
+   "date": "2026-12-12",
+   "weekday": "Sat",
+   "dayType": "Brisbane arrival (missed VA 932, rebooking pending)",
+   "calories": 490,
+   "proteinG": 15,
+   "calciumMg": 450,
+   "fiberG": 11.0,
+   "waterL": 0.54,
+   "fatG": 27.0,
+   "saturatedFatG": 11.0,
+   "cholesterolMg": 15,
+   "items": [
+    {
+     "name": "Chia pudding cup with granola + blueberries, Brisbane airport (ESTIMATE)",
+     "kcal": 380,
+     "proteinG": 9,
+     "photo": "2026-12-12-chia"
+    },
+    {
+     "name": "Campos flat white ~240 mL (ESTIMATE)",
+     "kcal": 110,
+     "proteinG": 6
+    }
+   ],
+   "notes": "So far: airport chia cup + coffee. Flight meals logged under Dec 11."
+  },
+  {
+   "date": "2026-12-11",
+   "weekday": "Fri",
+   "dayType": "In flight SFO-Brisbane (date line)",
+   "calories": 1620,
+   "proteinG": 87,
+   "calciumMg": 320,
+   "fiberG": 8.5,
+   "waterL": 0.5,
+   "fatG": 75.5,
+   "saturatedFatG": 24.5,
+   "cholesterolMg": 570,
+   "items": [
+    {
+     "name": "Flight dinner: salmon + shrimp (no photo - ESTIMATE)",
+     "kcal": 650,
+     "proteinG": 45
+    },
+    {
+     "name": "Flight breakfast: scrambled eggs + 2 sausages + potatoes + asparagus + fruit bowl + croissant + Chobani vanilla yogurt + butter + tea (photo, ESTIMATES, all eaten assumed)",
+     "kcal": 970,
+     "proteinG": 42,
+     "photo": "2026-12-11-flight-breakfast"
+    }
+   ],
+   "notes": "FINAL. In-flight day. Both meals estimated; dinner no photo (salmon + shrimp, \"really not tasty\")."
+  },
+  {
    "date": "2026-12-10",
    "weekday": "Thu",
    "dayType": "Travel day (SFO-Brisbane flight tonight)",
