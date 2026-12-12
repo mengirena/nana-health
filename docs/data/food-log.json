@@ -16,14 +16,14 @@
    "date": "2026-12-12",
    "weekday": "Sat",
    "dayType": "Brisbane arrival (missed VA 932, rebooking pending)",
-   "calories": 640,
-   "proteinG": 22,
+   "calories": 1040,
+   "proteinG": 44,
    "calciumMg": 450,
    "fiberG": 11.0,
    "waterL": 0.54,
-   "fatG": 34.0,
-   "saturatedFatG": 13.0,
-   "cholesterolMg": 35,
+   "fatG": 54.0,
+   "saturatedFatG": 17.0,
+   "cholesterolMg": 115,
    "items": [
     {
      "name": "Chia pudding cup with granola + blueberries, Brisbane airport (ESTIMATE)",
@@ -41,9 +41,21 @@
      "kcal": 150,
      "proteinG": 7,
      "photo": "2026-12-12-sushi"
+    },
+    {
+     "name": "Sushi Hub: 2 seared salmon rolls with scallop, mayo, tobiko, sweet sauce (ESTIMATE)",
+     "kcal": 220,
+     "proteinG": 12,
+     "photo": "2026-12-12-sushi2"
+    },
+    {
+     "name": "Sushi Hub: 2 salmon rolls topped with tobiko (ESTIMATE)",
+     "kcal": 180,
+     "proteinG": 10,
+     "photo": "2026-12-12-sushi3"
     }
    ],
-   "notes": "So far: airport chia cup + coffee (Brisbane), Sushi Hub 2 pieces (Sydney). Flight meals under Dec 11."
+   "notes": "So far: chia cup + coffee (Brisbane), Sushi Hub 3 plates / 6 pieces (Sydney)."
   },
   {
    "date": "2026-12-11",
