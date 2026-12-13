@@ -16,13 +16,13 @@
    "date": "2026-12-13",
    "weekday": "Sun",
    "dayType": "Sydney (Four Points)",
-   "calories": 2515,
+   "calories": 2535,
    "proteinG": 119,
-   "calciumMg": 1075,
+   "calciumMg": 1205,
    "fiberG": 16.5,
    "waterL": 0.74,
-   "fatG": 107.5,
-   "saturatedFatG": 32.0,
+   "fatG": 109.5,
+   "saturatedFatG": 32.3,
    "cholesterolMg": 1055,
    "items": [
     {
@@ -87,9 +87,13 @@
     {
      "name": "Banchan side dishes, partially eaten (ESTIMATE)",
      "kcal": 80
+    },
+    {
+     "name": "Supplements (multivitamin + fish oil etc.)",
+     "kcal": 20
     }
    ],
-   "notes": "FINAL. Hotel breakfast + Toby's flat white. Mother Chu's fan tuan + iced soy milk. Dinner mixed seafood soondubu + rice + partial banchan, soup left. Supplements not reported."
+   "notes": "FINAL. Hotel breakfast + Toby's flat white. Mother Chu's fan tuan + iced soy milk. Dinner mixed seafood soondubu + rice + partial banchan, soup left. Supplements taken."
   },
   {
    "date": "2026-12-12",
