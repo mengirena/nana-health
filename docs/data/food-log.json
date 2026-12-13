@@ -16,14 +16,14 @@
    "date": "2026-12-13",
    "weekday": "Sun",
    "dayType": "Sydney (Four Points)",
-   "calories": 885,
-   "proteinG": 43,
-   "calciumMg": 555,
+   "calories": 785,
+   "proteinG": 38,
+   "calciumMg": 370,
    "fiberG": 6.5,
-   "waterL": 0.23,
-   "fatG": 43.5,
-   "saturatedFatG": 17.0,
-   "cholesterolMg": 760,
+   "waterL": 0.05,
+   "fatG": 39.5,
+   "saturatedFatG": 14.5,
+   "cholesterolMg": 748,
    "items": [
     {
      "name": "Hotel breakfast: omelette (mushroom, tomato, spinach, cheese, ham) ~3 eggs (ESTIMATE)",
@@ -52,12 +52,12 @@
      "proteinG": 5
     },
     {
-     "name": "Latte, ~230 mL of large mug drank (ESTIMATE)",
-     "kcal": 130,
-     "proteinG": 7
+     "name": "Flat white, barely drank - a few sips (ESTIMATE)",
+     "kcal": 30,
+     "proteinG": 2
     }
    ],
-   "notes": "So far: hotel breakfast. Leftover photo: omelette + egg finished, most of hash brown left, ~1/3 latte left."
+   "notes": "So far: hotel breakfast. Leftover photo: omelette + egg finished, most of hash brown left; flat white barely drank (corrected)."
   },
   {
    "date": "2026-12-12",
