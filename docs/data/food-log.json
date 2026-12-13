@@ -13,6 +13,43 @@
  },
  "days": [
   {
+   "date": "2026-12-14",
+   "weekday": "Mon",
+   "dayType": "Sydney (Four Points)",
+   "calories": 485,
+   "proteinG": 22,
+   "calciumMg": 95,
+   "fiberG": 3.5,
+   "waterL": 0,
+   "fatG": 25.0,
+   "saturatedFatG": 8.5,
+   "cholesterolMg": 405,
+   "items": [
+    {
+     "name": "Hotel breakfast: 2 fried eggs (ESTIMATE)",
+     "kcal": 180,
+     "proteinG": 12,
+     "photo": "2026-12-14-breakfast"
+    },
+    {
+     "name": "Sausage x1 (ESTIMATE)",
+     "kcal": 140,
+     "proteinG": 7
+    },
+    {
+     "name": "Fruit: orange, watermelon, kiwi, pineapple (ESTIMATE)",
+     "kcal": 130,
+     "proteinG": 1
+    },
+    {
+     "name": "Yogurt, part eaten per leftover photo (ESTIMATE)",
+     "kcal": 35,
+     "proteinG": 2
+    }
+   ],
+   "notes": "So far: hotel breakfast. Leftover photo: eggs + sausage finished, some yogurt left."
+  },
+  {
    "date": "2026-12-13",
    "weekday": "Sun",
    "dayType": "Sydney (Four Points)",
