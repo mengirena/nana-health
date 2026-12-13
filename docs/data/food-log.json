@@ -16,14 +16,14 @@
    "date": "2026-12-13",
    "weekday": "Sun",
    "dayType": "Sydney (Four Points)",
-   "calories": 2335,
-   "proteinG": 110,
-   "calciumMg": 1025,
-   "fiberG": 14.5,
+   "calories": 2515,
+   "proteinG": 119,
+   "calciumMg": 1075,
+   "fiberG": 16.5,
    "waterL": 0.74,
-   "fatG": 101.5,
-   "saturatedFatG": 30.0,
-   "cholesterolMg": 910,
+   "fatG": 107.5,
+   "saturatedFatG": 32.0,
+   "cholesterolMg": 1055,
    "items": [
     {
      "name": "Hotel breakfast: omelette (mushroom, tomato, spinach, cheese, ham) ~3 eggs (ESTIMATE)",
@@ -74,12 +74,22 @@
      "proteinG": 14
     },
     {
-     "name": "Dinner Bukchangdong Soft Tofu set (receipt via main chat; no photo - ESTIMATE)",
-     "kcal": 650,
-     "proteinG": 35
+     "name": "Dinner Bukchangdong: mixed seafood soft tofu stew solids + egg, soup mostly left (ESTIMATE)",
+     "kcal": 420,
+     "proteinG": 38,
+     "photo": "2026-12-13-dinner"
+    },
+    {
+     "name": "Rice bowl with dinner (ESTIMATE)",
+     "kcal": 330,
+     "proteinG": 6
+    },
+    {
+     "name": "Banchan side dishes, partially eaten (ESTIMATE)",
+     "kcal": 80
     }
    ],
-   "notes": "FINAL. Hotel breakfast + Toby's flat white. Mother Chu's fan tuan + iced soy milk (photo Dec 14). Dinner soft tofu (receipt only, estimate). Supplements not reported."
+   "notes": "FINAL. Hotel breakfast + Toby's flat white. Mother Chu's fan tuan + iced soy milk. Dinner mixed seafood soondubu + rice + partial banchan, soup left. Supplements not reported."
   },
   {
    "date": "2026-12-12",
