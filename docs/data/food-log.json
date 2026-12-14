@@ -16,12 +16,12 @@
    "date": "2026-12-15",
    "weekday": "Tue",
    "dayType": "Sydney (Four Points)",
-   "calories": 290,
+   "calories": 280,
    "proteinG": 7,
    "calciumMg": 120,
    "fiberG": 4.0,
    "waterL": 0,
-   "fatG": 8.5,
+   "fatG": 7.0,
    "saturatedFatG": 2.0,
    "cholesterolMg": 5,
    "items": [
@@ -36,8 +36,8 @@
      "kcal": 85
     },
     {
-     "name": "Yogurt dollop ~70 g (ESTIMATE)",
-     "kcal": 50,
+     "name": "Low-fat yogurt dollop ~70 g (ESTIMATE)",
+     "kcal": 40,
      "proteinG": 3
     }
    ],
