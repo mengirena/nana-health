@@ -16,14 +16,14 @@
    "date": "2026-12-14",
    "weekday": "Mon",
    "dayType": "Sydney (Four Points)",
-   "calories": 485,
-   "proteinG": 22,
-   "calciumMg": 95,
-   "fiberG": 3.5,
-   "waterL": 0,
-   "fatG": 25.0,
-   "saturatedFatG": 8.5,
-   "cholesterolMg": 405,
+   "calories": 1705,
+   "proteinG": 72,
+   "calciumMg": 385,
+   "fiberG": 9.0,
+   "waterL": 0.47,
+   "fatG": 82.0,
+   "saturatedFatG": 32.5,
+   "cholesterolMg": 685,
    "items": [
     {
      "name": "Hotel breakfast: 2 fried eggs (ESTIMATE)",
@@ -45,9 +45,26 @@
      "name": "Yogurt, part eaten per leftover photo (ESTIMATE)",
      "kcal": 35,
      "proteinG": 2
+    },
+    {
+     "name": "Lunch Brewtown: plain croissant, large (ESTIMATE)",
+     "kcal": 330,
+     "proteinG": 6,
+     "photo": "2026-12-14-lunch"
+    },
+    {
+     "name": "Brewtown latte ~220 mL (ESTIMATE)",
+     "kcal": 110,
+     "proteinG": 6
+    },
+    {
+     "name": "Dinner Rising Sun Workshop: Kumamoto tonkotsu ramen + onsen egg, finished assumed (ESTIMATE)",
+     "kcal": 780,
+     "proteinG": 38,
+     "photo": "2026-12-14-dinner"
     }
    ],
-   "notes": "So far: hotel breakfast. Leftover photo: eggs + sausage finished, some yogurt left."
+   "notes": "FINAL. Hotel breakfast. Brewtown croissant + latte. Rising Sun Kumamoto ramen. Supplements not reported."
   },
   {
    "date": "2026-12-13",
