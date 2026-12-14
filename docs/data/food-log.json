@@ -13,6 +13,37 @@
  },
  "days": [
   {
+   "date": "2026-12-15",
+   "weekday": "Tue",
+   "dayType": "Sydney (Four Points)",
+   "calories": 290,
+   "proteinG": 7,
+   "calciumMg": 120,
+   "fiberG": 4.0,
+   "waterL": 0,
+   "fatG": 8.5,
+   "saturatedFatG": 2.0,
+   "cholesterolMg": 5,
+   "items": [
+    {
+     "name": "Hotel breakfast: wholemeal toast 1 slice + Meadowlea spread 10 g (ESTIMATE)",
+     "kcal": 155,
+     "proteinG": 4,
+     "photo": "2026-12-15-breakfast"
+    },
+    {
+     "name": "Pineapple x4 + grapes x5 (ESTIMATE)",
+     "kcal": 85
+    },
+    {
+     "name": "Yogurt dollop ~70 g (ESTIMATE)",
+     "kcal": 50,
+     "proteinG": 3
+    }
+   ],
+   "notes": "So far: light hotel breakfast."
+  },
+  {
    "date": "2026-12-14",
    "weekday": "Mon",
    "dayType": "Sydney (Four Points)",
