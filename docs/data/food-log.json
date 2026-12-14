@@ -16,14 +16,14 @@
    "date": "2026-12-15",
    "weekday": "Tue",
    "dayType": "Sydney (Four Points)",
-   "calories": 280,
-   "proteinG": 7,
-   "calciumMg": 120,
+   "calories": 460,
+   "proteinG": 19,
+   "calciumMg": 170,
    "fiberG": 4.0,
    "waterL": 0,
-   "fatG": 7.0,
-   "saturatedFatG": 2.0,
-   "cholesterolMg": 5,
+   "fatG": 21.0,
+   "saturatedFatG": 6.0,
+   "cholesterolMg": 375,
    "items": [
     {
      "name": "Hotel breakfast: wholemeal toast 1 slice + Meadowlea spread 10 g (ESTIMATE)",
@@ -39,6 +39,12 @@
      "name": "Low-fat yogurt dollop ~70 g (ESTIMATE)",
      "kcal": 40,
      "proteinG": 3
+    },
+    {
+     "name": "Sunny-side eggs x2 (ESTIMATE)",
+     "kcal": 180,
+     "proteinG": 12,
+     "photo": "2026-12-15-eggs"
     }
    ],
    "notes": "So far: light hotel breakfast."
