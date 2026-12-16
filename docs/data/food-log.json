@@ -13,22 +13,65 @@
  },
  "days": [
   {
+   "date": "2026-12-16",
+   "weekday": "Wed",
+   "dayType": "Sydney (Four Points)",
+   "calories": 1730,
+   "proteinG": 121,
+   "calciumMg": 580,
+   "fiberG": 12.0,
+   "waterL": 0.2,
+   "fatG": 67.0,
+   "saturatedFatG": 15.3,
+   "cholesterolMg": 515,
+   "items": [
+    {
+     "name": "Hotel breakfast: seeded toast ~60% + spread, orange wedges, yogurt (ESTIMATE)",
+     "kcal": 210,
+     "proteinG": 7,
+     "photo": "2026-12-16-breakfast"
+    },
+    {
+     "name": "Braised chicken rice: 80% chicken, 50% rice, braised egg (ESTIMATE)",
+     "kcal": 750,
+     "proteinG": 55,
+     "photo": "2026-12-16-lunch"
+    },
+    {
+     "name": "Seafood soondubu solids + rice ~60%, soup left (ESTIMATE)",
+     "kcal": 615,
+     "proteinG": 42,
+     "photo": "2026-12-16-dinner"
+    },
+    {
+     "name": "Travel protein shake, 1 scoop + creatine + chia + sesame (ESTIMATE)",
+     "kcal": 135,
+     "proteinG": 17
+    },
+    {
+     "name": "Supplements: Alive! Women Ultra + fish oil + beta-alanine",
+     "kcal": 20
+    }
+   ],
+   "notes": "FINAL. Hotel breakfast, braised chicken rice, seafood soondubu, travel shake, supplements."
+  },
+  {
    "date": "2026-12-15",
    "weekday": "Tue",
    "dayType": "Sydney (Four Points)",
-   "calories": 460,
-   "proteinG": 19,
-   "calciumMg": 170,
-   "fiberG": 4.0,
-   "waterL": 0,
-   "fatG": 21.0,
-   "saturatedFatG": 6.0,
-   "cholesterolMg": 375,
+   "calories": 1883,
+   "proteinG": 112,
+   "calciumMg": 760,
+   "fiberG": 13.0,
+   "waterL": 0.59,
+   "fatG": 79.5,
+   "saturatedFatG": 20.2,
+   "cholesterolMg": 1085,
    "items": [
     {
-     "name": "Hotel breakfast: wholemeal toast 1 slice + Meadowlea spread 10 g (ESTIMATE)",
-     "kcal": 155,
-     "proteinG": 4,
+     "name": "Hotel breakfast: wholemeal toast HALF slice + Meadowlea spread half (ESTIMATE)",
+     "kcal": 78,
+     "proteinG": 2,
      "photo": "2026-12-15-breakfast"
     },
     {
@@ -45,9 +88,32 @@
      "kcal": 180,
      "proteinG": 12,
      "photo": "2026-12-15-eggs"
+    },
+    {
+     "name": "One Shot Specialty large coffee, logged as latte (ESTIMATE, type unconfirmed)",
+     "kcal": 150,
+     "proteinG": 8
+    },
+    {
+     "name": "Lunch: seafood & gai lan soup (ESTIMATE)",
+     "kcal": 260,
+     "proteinG": 26,
+     "photo": "2026-12-15-lunch"
+    },
+    {
+     "name": "Century egg tofu 皮蛋豆腐 (ESTIMATE)",
+     "kcal": 180,
+     "proteinG": 11,
+     "photo": "2026-12-15-tofu"
+    },
+    {
+     "name": "Dinner Dopa Donburi: chicken don, brown rice, teriyaki, scrambled eggs (ESTIMATE)",
+     "kcal": 910,
+     "proteinG": 50,
+     "photo": "2026-12-15-dinner"
     }
    ],
-   "notes": "So far: light hotel breakfast."
+   "notes": "FINAL. Hotel breakfast, One Shot coffee, seafood soup + century egg tofu, Dopa chicken don. Supplements not reported."
   },
   {
    "date": "2026-12-14",
