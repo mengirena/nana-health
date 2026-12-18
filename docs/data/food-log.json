@@ -16,14 +16,14 @@
    "date": "2026-12-18",
    "weekday": "Fri",
    "dayType": "Thornton (family)",
-   "calories": 1837,
-   "proteinG": 59,
-   "calciumMg": 795,
-   "fiberG": 21.0,
-   "waterL": 0.1,
-   "fatG": 92.0,
-   "saturatedFatG": 31.5,
-   "cholesterolMg": 390,
+   "calories": 2142,
+   "proteinG": 84,
+   "calciumMg": 1295,
+   "fiberG": 24.0,
+   "waterL": 0.65,
+   "fatG": 106.0,
+   "saturatedFatG": 35.5,
+   "cholesterolMg": 410,
    "items": [
     {
      "name": "Breakfast: 2 eggs + toast, not finished (ESTIMATE)",
@@ -53,9 +53,23 @@
      "kcal": 740,
      "proteinG": 24,
      "photo": "2026-12-18-dinner"
+    },
+    {
+     "name": "Coffee, logged as latte (ESTIMATE, type unconfirmed)",
+     "kcal": 150,
+     "proteinG": 8
+    },
+    {
+     "name": "Travel protein shake (ESTIMATE)",
+     "kcal": 135,
+     "proteinG": 17
+    },
+    {
+     "name": "Supplements: Alive! Women Ultra + fish oil",
+     "kcal": 20
     }
    ],
-   "notes": "FINAL. Eggs+toast, granola bowl, Oak sips, rice noodle curry, naan + mushroom + paneer. Supplements/shake not reported."
+   "notes": "FINAL. Eggs+toast, granola bowl, Oak sips, rice noodle curry, naan + mushroom + paneer, coffee, shake, supplements."
   },
   {
    "date": "2026-12-17",
