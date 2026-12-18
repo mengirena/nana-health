@@ -13,6 +13,121 @@
  },
  "days": [
   {
+   "date": "2026-12-18",
+   "weekday": "Fri",
+   "dayType": "Thornton (family)",
+   "calories": 1837,
+   "proteinG": 59,
+   "calciumMg": 795,
+   "fiberG": 21.0,
+   "waterL": 0.1,
+   "fatG": 92.0,
+   "saturatedFatG": 31.5,
+   "cholesterolMg": 390,
+   "items": [
+    {
+     "name": "Breakfast: 2 eggs + toast, not finished (ESTIMATE)",
+     "kcal": 270,
+     "proteinG": 14,
+     "photo": "2026-12-18-breakfast"
+    },
+    {
+     "name": "Granola yogurt bowl, ~80% (ESTIMATE)",
+     "kcal": 520,
+     "proteinG": 14,
+     "photo": "2026-12-18-granola"
+    },
+    {
+     "name": "Oak chocolate milk, 2 sips (label)",
+     "kcal": 27,
+     "proteinG": 1
+    },
+    {
+     "name": "Rice noodle veggie curry (ESTIMATE)",
+     "kcal": 280,
+     "proteinG": 6,
+     "photo": "2026-12-18-noodles"
+    },
+    {
+     "name": "Dinner: naan + mushroom gravy + paneer gravy, double pic portion (ESTIMATE)",
+     "kcal": 740,
+     "proteinG": 24,
+     "photo": "2026-12-18-dinner"
+    }
+   ],
+   "notes": "FINAL. Eggs+toast, granola bowl, Oak sips, rice noodle curry, naan + mushroom + paneer. Supplements/shake not reported."
+  },
+  {
+   "date": "2026-12-17",
+   "weekday": "Thu",
+   "dayType": "Sydney (Four Points)",
+   "calories": 2260,
+   "proteinG": 85,
+   "calciumMg": 1035,
+   "fiberG": 10.0,
+   "waterL": 1.4,
+   "fatG": 108.0,
+   "saturatedFatG": 36.5,
+   "cholesterolMg": 650,
+   "items": [
+    {
+     "name": "Hotel breakfast: sunny-side eggs x2 (ESTIMATE)",
+     "kcal": 180,
+     "proteinG": 12,
+     "photo": "2026-12-17-breakfast"
+    },
+    {
+     "name": "Orange wedges x3 (ESTIMATE)",
+     "kcal": 45,
+     "proteinG": 1
+    },
+    {
+     "name": "One Shot Specialty large coffee, logged as latte (ESTIMATE, type unconfirmed)",
+     "kcal": 150,
+     "proteinG": 8
+    },
+    {
+     "name": "Lunch Mother Chu: salty soy milk 鹹豆漿 (ESTIMATE)",
+     "kcal": 300,
+     "proteinG": 14,
+     "photo": "2026-12-17-lunch"
+    },
+    {
+     "name": "Youtiao 油條 x2 sticks (ESTIMATE)",
+     "kcal": 400,
+     "proteinG": 8
+    },
+    {
+     "name": "Egg crepe 蛋餅, finished assumed (ESTIMATE)",
+     "kcal": 350,
+     "proteinG": 11
+    },
+    {
+     "name": "Haven Coffee small latte, full cream (ESTIMATE)",
+     "kcal": 100,
+     "proteinG": 5,
+     "photo": "2026-12-17-coffee"
+    },
+    {
+     "name": "KOI Strawberry Pillow cake (ESTIMATE)",
+     "kcal": 320,
+     "proteinG": 4,
+     "photo": "2026-12-17-dessert"
+    },
+    {
+     "name": "KOI Vanilla Cream White Cloud drink (ESTIMATE)",
+     "kcal": 280,
+     "proteinG": 5
+    },
+    {
+     "name": "Travel protein shake, 1 scoop + creatine + chia + sesame (ESTIMATE)",
+     "kcal": 135,
+     "proteinG": 17
+    }
+   ],
+   "notes": "FINAL. Hotel breakfast, One Shot coffee, Mother Chu lunch, Haven latte, KOI dessert, travel shake. Supplements not reported."
+  },
+  {
    "date": "2026-12-16",
    "weekday": "Wed",
    "dayType": "Sydney (Four Points)",
