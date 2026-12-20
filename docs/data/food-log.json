@@ -13,6 +13,78 @@
  },
  "days": [
   {
+   "date": "2026-12-19",
+   "weekday": "Sat",
+   "dayType": "Thornton (family)",
+   "calories": 1470,
+   "proteinG": 70,
+   "calciumMg": 440,
+   "fiberG": 17.3,
+   "waterL": 0.37,
+   "fatG": 45.0,
+   "saturatedFatG": 9.8,
+   "cholesterolMg": 115,
+   "items": [
+    {
+     "name": "Lunch: white rice ~1 cup (ESTIMATE)",
+     "kcal": 205,
+     "proteinG": 4,
+     "photo": "2026-12-19-lunch"
+    },
+    {
+     "name": "Dal / lentil curry ~3/4 cup (ESTIMATE)",
+     "kcal": 180,
+     "proteinG": 9
+    },
+    {
+     "name": "Okra veg curry, small (ESTIMATE)",
+     "kcal": 90,
+     "proteinG": 2
+    },
+    {
+     "name": "Chopped salad, small (ESTIMATE)",
+     "kcal": 30,
+     "proteinG": 0
+    },
+    {
+     "name": "Extra half portion rice (ESTIMATE)",
+     "kcal": 100,
+     "proteinG": 2
+    },
+    {
+     "name": "Extra half portion dal (ESTIMATE)",
+     "kcal": 90,
+     "proteinG": 5
+    },
+    {
+     "name": "Yogurt, 1 scoop (ESTIMATE)",
+     "kcal": 60,
+     "proteinG": 3
+    },
+    {
+     "name": "Dinner: fried chicken, palm-size portion (ESTIMATE)",
+     "kcal": 380,
+     "proteinG": 28,
+     "photo": "2026-12-19-dinner"
+    },
+    {
+     "name": "Travel protein shake (ESTIMATE)",
+     "kcal": 135,
+     "proteinG": 17
+    },
+    {
+     "name": "Pink cocktail (ESTIMATE)",
+     "kcal": 180,
+     "photo": "2026-12-19-cocktail"
+    },
+    {
+     "name": "Supplements",
+     "kcal": 20
+    }
+   ],
+   "notes": "FINAL. Lunch, fried chicken dinner, cocktail, shake, supplements. Breakfast/coffee not reported."
+  },
+  {
    "date": "2026-12-18",
    "weekday": "Fri",
    "dayType": "Thornton (family)",
