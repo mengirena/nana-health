@@ -13,6 +13,133 @@
  },
  "days": [
   {
+   "date": "2026-12-21",
+   "calories": 2075,
+   "proteinG": 99,
+   "calciumMg": 750,
+   "fiberG": 16.0,
+   "waterL": 0.8,
+   "fatG": 80.0,
+   "saturatedFatG": 16.0,
+   "cholesterolMg": 300,
+   "notes": "So far: latte, baguette, shake, Malabari + dosa + rice, mocktail, fries, dinner. Supplements unconfirmed.",
+   "items": [
+    {
+     "name": "Coffee latte (ESTIMATE)",
+     "kcal": 150,
+     "proteinG": 8
+    },
+    {
+     "name": "Baguette, fist-size (ESTIMATE)",
+     "kcal": 180,
+     "proteinG": 6
+    },
+    {
+     "name": "Protein shake with 100 mL milk (ESTIMATE)",
+     "kcal": 185,
+     "proteinG": 20
+    },
+    {
+     "name": "Prawn Malabari + dosa (ESTIMATE)",
+     "kcal": 650,
+     "proteinG": 28
+    },
+    {
+     "name": "Rice mixed in (ESTIMATE)",
+     "kcal": 150,
+     "proteinG": 3
+    },
+    {
+     "name": "Arrowtown Golden mocktail (ESTIMATE)",
+     "kcal": 150,
+     "proteinG": 0
+    },
+    {
+     "name": "Kumara fries, handful (ESTIMATE)",
+     "kcal": 120,
+     "proteinG": 1
+    },
+    {
+     "name": "Dinner: cucumber tomato yogurt bowl (ESTIMATE)",
+     "kcal": 110,
+     "proteinG": 4,
+     "photo": "2026-12-21-dinner"
+    },
+    {
+     "name": "Salmon, 3 dices (ESTIMATE)",
+     "kcal": 190,
+     "proteinG": 18
+    },
+    {
+     "name": "Pumpkin, 1 slice (ESTIMATE)",
+     "kcal": 80,
+     "proteinG": 2
+    },
+    {
+     "name": "Lamb, 1 slice (ESTIMATE)",
+     "kcal": 110,
+     "proteinG": 9
+    }
+   ]
+  },
+  {
+   "date": "2026-12-20",
+   "calories": 1884,
+   "proteinG": 94,
+   "calciumMg": 550,
+   "fiberG": 11.0,
+   "waterL": 0.7,
+   "fatG": 75.0,
+   "saturatedFatG": 19.0,
+   "cholesterolMg": 260,
+   "notes": "FINAL. Flat white, flight muffin, salmon donburi + miso + sashimi, half burger, ice cream, shake. Supplements missed.",
+   "items": [
+    {
+     "name": "Small flat white (ESTIMATE)",
+     "kcal": 100,
+     "proteinG": 5,
+     "photo": "2026-12-20-coffee"
+    },
+    {
+     "name": "In-flight breakfast muffin sandwich (label)",
+     "kcal": 259,
+     "proteinG": 12,
+     "photo": "2026-12-20-breakfast"
+    },
+    {
+     "name": "Lunch: salmon donburi, part eaten (ESTIMATE)",
+     "kcal": 450,
+     "proteinG": 22,
+     "photo": "2026-12-20-lunch"
+    },
+    {
+     "name": "Miso soup (ESTIMATE)",
+     "kcal": 60,
+     "proteinG": 4
+    },
+    {
+     "name": "Sashimi: 1 scallop + 1 tuna (ESTIMATE)",
+     "kcal": 60,
+     "proteinG": 10
+    },
+    {
+     "name": "Fergburger beef burger, half (ESTIMATE)",
+     "kcal": 450,
+     "proteinG": 20
+    },
+    {
+     "name": "Berry ice cream, chocolate cone (ESTIMATE)",
+     "kcal": 370,
+     "proteinG": 4
+    },
+    {
+     "name": "Travel protein shake (ESTIMATE)",
+     "kcal": 135,
+     "proteinG": 17
+    }
+   ]
+  },
+  {
    "date": "2026-12-19",
    "weekday": "Sat",
    "dayType": "Thornton (family)",
