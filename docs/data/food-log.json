@@ -13,6 +13,57 @@
  },
  "days": [
   {
+   "date": "2026-12-23",
+   "calories": 1791,
+   "proteinG": 94,
+   "calciumMg": 790,
+   "fiberG": 12.0,
+   "waterL": 1.15,
+   "fatG": 78.0,
+   "saturatedFatG": 20.5,
+   "cholesterolMg": 230,
+   "notes": "FINAL. Latte, half butter chicken pie, kombucha, fried chicken, choc milk, 2 oranges, shake. Supplements/breakfast not reported.",
+   "items": [
+    {
+     "name": "Coffee latte (ESTIMATE)",
+     "kcal": 150,
+     "proteinG": 8
+    },
+    {
+     "name": "Butter chicken pie, half (ESTIMATE)",
+     "kcal": 300,
+     "proteinG": 12,
+     "photo": "2026-12-23-lunch"
+    },
+    {
+     "name": "Kombucha 330mL (label)",
+     "kcal": 56,
+     "proteinG": 0
+    },
+    {
+     "name": "Fried chicken + half sauce (ESTIMATE)",
+     "kcal": 740,
+     "proteinG": 45,
+     "photo": "2026-12-23-dinner"
+    },
+    {
+     "name": "Lewis Road chocolate milk 300mL (ESTIMATE)",
+     "kcal": 270,
+     "proteinG": 10
+    },
+    {
+     "name": "Oranges x2",
+     "kcal": 140,
+     "proteinG": 2
+    },
+    {
+     "name": "Travel protein shake (ESTIMATE)",
+     "kcal": 135,
+     "proteinG": 17
+    }
+   ]
+  },
+  {
    "date": "2026-12-22",
    "calories": 2134,
    "proteinG": 95,
