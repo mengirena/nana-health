@@ -14,15 +14,15 @@
  "days": [
   {
    "date": "2026-12-22",
-   "calories": 2024,
-   "proteinG": 87,
-   "calciumMg": 690,
+   "calories": 2174,
+   "proteinG": 95,
+   "calciumMg": 970,
    "fiberG": 12.5,
-   "waterL": 0.85,
-   "fatG": 82.0,
-   "saturatedFatG": 18.5,
+   "waterL": 1.1,
+   "fatG": 88.0,
+   "saturatedFatG": 22.0,
    "cholesterolMg": 345,
-   "notes": "FINAL. Breakfast, Pringles + choc milk, bread + oysters, crayfish + fettuccine, ice cream, cocktail, shake. Supplements/coffee not reported.",
+   "notes": "FINAL. Breakfast, hotel coffee, Pringles + choc milk, bread + oysters, crayfish + fettuccine, ice cream, cocktail, shake. Supplements not reported.",
    "items": [
     {
      "name": "Breakfast: toast + egg + cottage cheese scoop (ESTIMATE)",
@@ -75,6 +75,11 @@
      "name": "Travel protein shake (ESTIMATE)",
      "kcal": 135,
      "proteinG": 17
+    },
+    {
+     "name": "Hotel coffee latte (ESTIMATE)",
+     "kcal": 150,
+     "proteinG": 8
     }
    ]
   },
