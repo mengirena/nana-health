@@ -14,13 +14,13 @@
  "days": [
   {
    "date": "2026-12-22",
-   "calories": 2174,
+   "calories": 2134,
    "proteinG": 95,
    "calciumMg": 970,
    "fiberG": 12.5,
    "waterL": 1.1,
-   "fatG": 88.0,
-   "saturatedFatG": 22.0,
+   "fatG": 84.0,
+   "saturatedFatG": 19.0,
    "cholesterolMg": 345,
    "notes": "FINAL. Breakfast, hotel coffee, Pringles + choc milk, bread + oysters, crayfish + fettuccine, ice cream, cocktail, shake. Supplements not reported.",
    "items": [
@@ -57,8 +57,8 @@
      "proteinG": 3
     },
     {
-     "name": "Creamy cocktail (ESTIMATE)",
-     "kcal": 220,
+     "name": "Passionfruit shake mocktail (ESTIMATE)",
+     "kcal": 180,
      "proteinG": 0
     },
     {
