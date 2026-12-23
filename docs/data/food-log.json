@@ -14,15 +14,15 @@
  "days": [
   {
    "date": "2026-12-23",
-   "calories": 1791,
+   "calories": 1811,
    "proteinG": 94,
-   "calciumMg": 790,
+   "calciumMg": 920,
    "fiberG": 12.0,
    "waterL": 1.15,
-   "fatG": 78.0,
-   "saturatedFatG": 20.5,
+   "fatG": 80.0,
+   "saturatedFatG": 20.8,
    "cholesterolMg": 230,
-   "notes": "FINAL. Latte, half butter chicken pie, kombucha, fried chicken, choc milk, 2 oranges, shake. Supplements/breakfast not reported.",
+   "notes": "FINAL. Latte, half butter chicken pie, kombucha, fried chicken, choc milk, 2 oranges, shake, supplements.",
    "items": [
     {
      "name": "Coffee latte (ESTIMATE)",
@@ -60,6 +60,10 @@
      "name": "Travel protein shake (ESTIMATE)",
      "kcal": 135,
      "proteinG": 17
+    },
+    {
+     "name": "Supplements",
+     "kcal": 20
     }
    ]
   },
