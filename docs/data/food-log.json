@@ -14,16 +14,21 @@
  "days": [
   {
    "date": "2026-12-23",
-   "calories": 1811,
-   "proteinG": 94,
-   "calciumMg": 920,
-   "fiberG": 12.0,
+   "calories": 2071,
+   "proteinG": 109,
+   "calciumMg": 1020,
+   "fiberG": 14.0,
    "waterL": 1.15,
-   "fatG": 80.0,
-   "saturatedFatG": 20.8,
-   "cholesterolMg": 230,
+   "fatG": 88.0,
+   "saturatedFatG": 23.0,
+   "cholesterolMg": 430,
    "notes": "FINAL. Latte, half butter chicken pie, kombucha, fried chicken, choc milk, 2 oranges, shake, supplements.",
    "items": [
+    {
+     "name": "Breakfast: egg + cottage cheese + toast (ESTIMATE)",
+     "kcal": 260,
+     "proteinG": 15
+    },
     {
      "name": "Coffee latte (ESTIMATE)",
      "kcal": 150,
