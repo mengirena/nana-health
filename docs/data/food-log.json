@@ -14,15 +14,15 @@
  "days": [
   {
    "date": "2026-12-21",
-   "calories": 2075,
+   "calories": 2095,
    "proteinG": 99,
-   "calciumMg": 750,
+   "calciumMg": 880,
    "fiberG": 16.0,
    "waterL": 0.8,
-   "fatG": 80.0,
-   "saturatedFatG": 16.0,
+   "fatG": 82.0,
+   "saturatedFatG": 16.3,
    "cholesterolMg": 300,
-   "notes": "So far: latte, baguette, shake, Malabari + dosa + rice, mocktail, fries, dinner. Supplements unconfirmed.",
+   "notes": "FINAL. Latte, baguette, shake, Malabari + dosa + rice, mocktail, fries, dinner, supplements.",
    "items": [
     {
      "name": "Coffee latte (ESTIMATE)",
@@ -79,6 +79,10 @@
      "name": "Lamb, 1 slice (ESTIMATE)",
      "kcal": 110,
      "proteinG": 9
+    },
+    {
+     "name": "Supplements",
+     "kcal": 20
     }
    ]
   },
