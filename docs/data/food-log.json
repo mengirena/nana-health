@@ -13,6 +13,72 @@
  },
  "days": [
   {
+   "date": "2026-12-22",
+   "calories": 2024,
+   "proteinG": 87,
+   "calciumMg": 690,
+   "fiberG": 12.5,
+   "waterL": 0.85,
+   "fatG": 82.0,
+   "saturatedFatG": 18.5,
+   "cholesterolMg": 345,
+   "notes": "FINAL. Breakfast, Pringles + choc milk, bread + oysters, crayfish + fettuccine, ice cream, cocktail, shake. Supplements/coffee not reported.",
+   "items": [
+    {
+     "name": "Breakfast: toast + egg + cottage cheese scoop (ESTIMATE)",
+     "kcal": 260,
+     "proteinG": 15,
+     "photo": "2026-12-22-breakfast"
+    },
+    {
+     "name": "Pringles, half can (label)",
+     "kcal": 129,
+     "proteinG": 1
+    },
+    {
+     "name": "Chocolate milk, cup (ESTIMATE)",
+     "kcal": 180,
+     "proteinG": 6
+    },
+    {
+     "name": "Dinner: crayfish half (ESTIMATE)",
+     "kcal": 150,
+     "proteinG": 20,
+     "photo": "2026-12-22-dinner"
+    },
+    {
+     "name": "Mushroom spinach fettuccine, 80% (ESTIMATE)",
+     "kcal": 560,
+     "proteinG": 16
+    },
+    {
+     "name": "Ice cream cup (ESTIMATE)",
+     "kcal": 200,
+     "proteinG": 3
+    },
+    {
+     "name": "Creamy cocktail (ESTIMATE)",
+     "kcal": 220,
+     "proteinG": 0
+    },
+    {
+     "name": "Bread, 1 wedge (ESTIMATE)",
+     "kcal": 160,
+     "proteinG": 5
+    },
+    {
+     "name": "Oysters x2 (ESTIMATE)",
+     "kcal": 30,
+     "proteinG": 4
+    },
+    {
+     "name": "Travel protein shake (ESTIMATE)",
+     "kcal": 135,
+     "proteinG": 17
+    }
+   ]
+  },
+  {
    "date": "2026-12-21",
    "calories": 2095,
    "proteinG": 99,
