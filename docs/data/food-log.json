@@ -38,8 +38,8 @@
   },
   {
    "date": "2026-12-28",
-   "calories": 1330,
-   "proteinG": 74,
+   "calories": 1670,
+   "proteinG": 84,
    "calciumMg": 700,
    "fiberG": 8.0,
    "waterL": 0.8,
@@ -62,6 +62,16 @@
      "name": "Masala Punjabi chicken + roti (ESTIMATE)",
      "kcal": 650,
      "proteinG": 40
+    },
+    {
+     "name": "Hot chocolate, most (ESTIMATE)",
+     "kcal": 250,
+     "proteinG": 8
+    },
+    {
+     "name": "Snowman mousse, 3 bites (ESTIMATE)",
+     "kcal": 90,
+     "proteinG": 2
     }
    ]
   },
