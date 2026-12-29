@@ -37,6 +37,55 @@
    ]
   },
   {
+   "date": "2026-12-29",
+   "calories": 2070,
+   "proteinG": 106,
+   "calciumMg": 650,
+   "fiberG": 12.0,
+   "waterL": 1.0,
+   "fatG": 78.0,
+   "saturatedFatG": 20.0,
+   "cholesterolMg": 550,
+   "notes": "Shakshuka + latte, waffle bites + berry smoothie, Gatherings dinner. Shake/supplements unconfirmed.",
+   "items": [
+    {
+     "name": "Shakshuka (ESTIMATE)",
+     "kcal": 650,
+     "proteinG": 32
+    },
+    {
+     "name": "Empire latte (ESTIMATE)",
+     "kcal": 150,
+     "proteinG": 8
+    },
+    {
+     "name": "Waffle, few bites (ESTIMATE)",
+     "kcal": 120,
+     "proteinG": 2
+    },
+    {
+     "name": "Berry smoothie, most (ESTIMATE)",
+     "kcal": 200,
+     "proteinG": 3
+    },
+    {
+     "name": "Langoustine toast (ESTIMATE)",
+     "kcal": 350,
+     "proteinG": 20
+    },
+    {
+     "name": "Tuna steak salad (ESTIMATE)",
+     "kcal": 450,
+     "proteinG": 35
+    },
+    {
+     "name": "Madeleine half + meringue bites (ESTIMATE)",
+     "kcal": 150,
+     "proteinG": 6
+    }
+   ]
+  },
+  {
    "date": "2026-12-28",
    "calories": 1670,
    "proteinG": 84,
