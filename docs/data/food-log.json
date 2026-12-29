@@ -13,6 +13,57 @@
  },
  "days": [
   {
+   "date": "2026-12-25",
+   "calories": 2380,
+   "proteinG": 135,
+   "calciumMg": 700,
+   "fiberG": 12.0,
+   "waterL": 1.0,
+   "fatG": 95.0,
+   "saturatedFatG": 24.0,
+   "cholesterolMg": 650,
+   "notes": "Shake, chicken sandwich + sweet potato, Hermitage buffet. Supplements/coffee unconfirmed.",
+   "items": [
+    {
+     "name": "Travel protein shake (ESTIMATE)",
+     "kcal": 135,
+     "proteinG": 17
+    },
+    {
+     "name": "Chicken sandwich (ESTIMATE)",
+     "kcal": 450,
+     "proteinG": 28,
+     "photo": "2026-12-25-lunch"
+    },
+    {
+     "name": "Sweet potato, half fist (ESTIMATE)",
+     "kcal": 45,
+     "proteinG": 1
+    },
+    {
+     "name": "Hermitage buffet seafood plate (ESTIMATE)",
+     "kcal": 450,
+     "proteinG": 40,
+     "photo": "2026-12-25-dinner"
+    },
+    {
+     "name": "Buffet fries, beet, bites (ESTIMATE)",
+     "kcal": 300,
+     "proteinG": 8
+    },
+    {
+     "name": "Buffet roast, salmon, soup plate (ESTIMATE)",
+     "kcal": 550,
+     "proteinG": 35
+    },
+    {
+     "name": "Buffet desserts + soft serve (ESTIMATE)",
+     "kcal": 450,
+     "proteinG": 6
+    }
+   ]
+  },
+  {
    "date": "2026-12-24",
    "calories": 2040,
    "proteinG": 94,
