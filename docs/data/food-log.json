@@ -37,6 +37,35 @@
    ]
   },
   {
+   "date": "2026-12-28",
+   "calories": 1330,
+   "proteinG": 74,
+   "calciumMg": 700,
+   "fiberG": 8.0,
+   "waterL": 0.8,
+   "fatG": 52.0,
+   "saturatedFatG": 16.0,
+   "cholesterolMg": 520,
+   "notes": "Two lattes, eggs on toast, masala chicken + roti. Shake/supplements unconfirmed.",
+   "items": [
+    {
+     "name": "Lattes x2 (ESTIMATE)",
+     "kcal": 300,
+     "proteinG": 16
+    },
+    {
+     "name": "Sunny eggs on toast (ESTIMATE)",
+     "kcal": 380,
+     "proteinG": 18
+    },
+    {
+     "name": "Masala Punjabi chicken + roti (ESTIMATE)",
+     "kcal": 650,
+     "proteinG": 40
+    }
+   ]
+  },
+  {
    "date": "2026-12-27",
    "calories": 2370,
    "proteinG": 120,
