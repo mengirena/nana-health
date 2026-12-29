@@ -13,6 +13,77 @@
  },
  "days": [
   {
+   "date": "2026-12-24",
+   "calories": 2040,
+   "proteinG": 94,
+   "calciumMg": 650,
+   "fiberG": 8.0,
+   "waterL": 1.0,
+   "fatG": 72.0,
+   "saturatedFatG": 16.0,
+   "cholesterolMg": 380,
+   "notes": "So far: latte, baked egg, sushi + sashimi, choc milk, chocolate, Fudog dinner. Shake/supplements unconfirmed.",
+   "items": [
+    {
+     "name": "Coffee latte (ESTIMATE)",
+     "kcal": 150,
+     "proteinG": 8
+    },
+    {
+     "name": "Baked egg, quarter (ESTIMATE)",
+     "kcal": 160,
+     "proteinG": 14
+    },
+    {
+     "name": "Sushi 8 pieces (ESTIMATE)",
+     "kcal": 480,
+     "proteinG": 20,
+     "photo": "2026-12-24-lunch"
+    },
+    {
+     "name": "Salmon sashimi (ESTIMATE)",
+     "kcal": 250,
+     "proteinG": 25
+    },
+    {
+     "name": "Chocolate milk cup (ESTIMATE)",
+     "kcal": 180,
+     "proteinG": 6
+    },
+    {
+     "name": "Chocolate (ESTIMATE)",
+     "kcal": 60,
+     "proteinG": 1
+    },
+    {
+     "name": "Fudog: mocktail (ESTIMATE)",
+     "kcal": 120,
+     "proteinG": 0
+    },
+    {
+     "name": "Prawn & pork dumplings (ESTIMATE)",
+     "kcal": 180,
+     "proteinG": 9,
+     "photo": "2026-12-24-dinner"
+    },
+    {
+     "name": "Noodles, some (ESTIMATE)",
+     "kcal": 150,
+     "proteinG": 4
+    },
+    {
+     "name": "Agedashi tofu x2 (ESTIMATE)",
+     "kcal": 160,
+     "proteinG": 8
+    },
+    {
+     "name": "Panna cotta + cheesecake bites (ESTIMATE)",
+     "kcal": 150,
+     "proteinG": 3
+    }
+   ]
+  },
+  {
    "date": "2026-12-23",
    "calories": 2071,
    "proteinG": 109,
