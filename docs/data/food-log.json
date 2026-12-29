@@ -13,6 +13,74 @@
  },
  "days": [
   {
+   "date": "2026-12-30",
+   "calories": 285,
+   "proteinG": 25,
+   "calciumMg": 370,
+   "fiberG": 3.0,
+   "waterL": 0.6,
+   "fatG": 12.0,
+   "saturatedFatG": 4.0,
+   "cholesterolMg": 20,
+   "notes": "So far: latte + travel shake. Flight day.",
+   "items": [
+    {
+     "name": "Coffee latte 12oz (ESTIMATE)",
+     "kcal": 150,
+     "proteinG": 8
+    },
+    {
+     "name": "Travel protein shake (ESTIMATE)",
+     "kcal": 135,
+     "proteinG": 17
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "calories": 2370,
+   "proteinG": 120,
+   "calciumMg": 400,
+   "fiberG": 6.0,
+   "waterL": 0.6,
+   "fatG": 34.0,
+   "saturatedFatG": 13.0,
+   "cholesterolMg": 420,
+   "notes": "Breakfast, pie/lattes, King of Snake dinner for two (half share). Shake/supplements unconfirmed.",
+   "items": [
+    {
+     "name": "Hermitage breakfast + latte (ESTIMATE)",
+     "kcal": 750,
+     "proteinG": 28
+    },
+    {
+     "name": "Pie, half (ESTIMATE)",
+     "kcal": 300,
+     "proteinG": 12
+    },
+    {
+     "name": "Coffee latte (ESTIMATE)",
+     "kcal": 150,
+     "proteinG": 8
+    },
+    {
+     "name": "Meringue, one bite (ESTIMATE)",
+     "kcal": 40,
+     "proteinG": 0
+    },
+    {
+     "name": "Sesame latte (ESTIMATE)",
+     "kcal": 200,
+     "proteinG": 8
+    },
+    {
+     "name": "King of Snake dinner share (ESTIMATE)",
+     "kcal": 930,
+     "proteinG": 64
+    }
+   ]
+  },
+  {
    "date": "2026-12-26",
    "calories": 2540,
    "proteinG": 96,
