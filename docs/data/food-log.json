@@ -14,7 +14,7 @@
  "days": [
   {
    "date": "2026-12-26",
-   "calories": 2520,
+   "calories": 2540,
    "proteinG": 96,
    "calciumMg": 350,
    "fiberG": 5.0,
@@ -63,6 +63,11 @@
     {
      "name": "Kiwi mocktail (ESTIMATE)",
      "kcal": 150,
+     "proteinG": 0
+    },
+    {
+     "name": "Supplements",
+     "kcal": 20,
      "proteinG": 0
     }
    ]
