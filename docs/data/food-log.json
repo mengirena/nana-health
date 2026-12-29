@@ -13,6 +13,61 @@
  },
  "days": [
   {
+   "date": "2026-12-26",
+   "calories": 2520,
+   "proteinG": 96,
+   "calciumMg": 350,
+   "fiberG": 5.0,
+   "waterL": 0.5,
+   "fatG": 32.0,
+   "saturatedFatG": 12.0,
+   "cholesterolMg": 380,
+   "notes": "Breakfast, soup/matcha/fries/squid, wings + pizza bread + mocktail. Shake/supplements unconfirmed.",
+   "items": [
+    {
+     "name": "Hermitage breakfast + latte, leftover-adjusted (ESTIMATE)",
+     "kcal": 650,
+     "proteinG": 25,
+     "photo": "2026-12-26-breakfast"
+    },
+    {
+     "name": "Mushroom soup (ESTIMATE)",
+     "kcal": 250,
+     "proteinG": 6
+    },
+    {
+     "name": "Matcha latte (ESTIMATE)",
+     "kcal": 180,
+     "proteinG": 7
+    },
+    {
+     "name": "Fries 80% (ESTIMATE)",
+     "kcal": 320,
+     "proteinG": 4
+    },
+    {
+     "name": "Fried squid x2 (ESTIMATE)",
+     "kcal": 120,
+     "proteinG": 10
+    },
+    {
+     "name": "Chicken wings x4 (ESTIMATE)",
+     "kcal": 400,
+     "proteinG": 32
+    },
+    {
+     "name": "Pizza bread x3 (ESTIMATE)",
+     "kcal": 450,
+     "proteinG": 12
+    },
+    {
+     "name": "Kiwi mocktail (ESTIMATE)",
+     "kcal": 150,
+     "proteinG": 0
+    }
+   ]
+  },
+  {
    "date": "2026-12-25",
    "calories": 2550,
    "proteinG": 143,
